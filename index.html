@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BTLED-ICT Project · Arcianne</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">Arcianne</div>
+  <nav id="nav" aria-label="Main">
+    <a href="#home" data-p="home">Home</a>
+    <a href="#subjects" data-p="subjects">Subjects</a>
+    <a href="#notes" data-p="notes">Notes</a>
+    <a href="#gallery" data-p="gallery">Gallery</a>
+    <a href="#about" data-p="about">About</a>
+    <a href="#preferences" data-p="preferences">Settings</a>
+  </nav>
+</header>
+
+<main>
+<section class="page" id="home">
+  <div class="hero">
+    <div class="sun"></div><div class="cloud"></div>
+    <small>BTLED-ICT Project</small>
+    <h1>PROJECT ARCIANNE.</h1>
+    <p>Welcome to my BTLED-ICT project. This is where I keep my subjects and study notes in one place.</p>
+  </div>
+  <div class="grid">
+    <a class="card" href="#subjects"><span class="tag">Subjects</span><h3>What I’m studying</h3><p>See my subjects and what each one covers.</p></a>
+    <a class="card" href="#notes"><span class="tag">Notes</span><h3>My study notes</h3><p>Read and search my notes.</p></a>
+    <a class="card" href="#about"><span class="tag">About</span><h3>About this project</h3><p>Who made it and why.</p></a>
+  </div>
+</section>
+
+<section class="page" id="subjects">
+  <h2>Subjects</h2>
+  <p class="lead">Pick a subject to see its notes. These are sample subjects, so replace them with your own.</p>
+  <div class="grid" id="subjgrid"></div>
+</section>
+
+<section class="page" id="notes">
+  <h2>Notes</h2>
+  <p class="lead">My study notes. Search them or filter by subject.</p>
+  <div class="tools">
+    <input id="nsearch" type="search" placeholder="Search notes" aria-label="Search notes">
+    <select id="nfilter" aria-label="Filter by subject"></select>
+  </div>
+  <div class="grid" id="notegrid"></div>
+</section>
+
+<section class="page" id="gallery">
+  <h2>Gallery</h2>
+  <p class="lead">Pictures and videos from my studies.</p>
+  <div class="grid" id="gallerygrid"></div>
+</section>
+
+<section class="page" id="about">
+  <h2>About</h2>
+  <p class="lead">This site is a BTLED-ICT project made by Arcianne. From Zamboanga Peninsula Polytechnic State University,1st Year BTLED-ICT Student, and this Website is for Practicing.</p>
+  <div class="grid">
+    <div class="card"><h3>Program</h3><p>Bachelor of Technology and Livelihood Education, major in ICT</p></div>
+    <div class="card"><h3>Made by</h3><p>Arcianne</p><p>Ace/Arianne</p></div>
+    <div class="card"><h3>Contact</h3><p>sanosajohnace19@gmail.com</p></div>
+  </div>
+</section>
+
+<section class="page" id="preferences">
+  <h2>Settings</h2>
+  <p class="lead">Change how the site looks. Your choices are remembered in this browser.</p>
+  <div class="set"><div><strong>Theme</strong><span>Light, dark, or follow your device</span></div>
+    <div class="seg" id="theme"><button class="ghost" data-t="auto">Auto</button><button class="ghost" data-t="light">Light</button><button class="ghost" data-t="dark">Dark</button></div></div>
+  <div class="set"><div><strong>Text size</strong><span>Make the text easier to read</span></div>
+    <div class="seg" id="size"><button class="ghost" data-s="15">Small</button><button class="ghost" data-s="16">Normal</button><button class="ghost" data-s="19">Large</button></div></div>
+</section>
+</main>
+
+<footer>BTLED-ICT Project · Arcianne · 2026 (POWERED BY HTML, CSS, AND JAVASCRIPT, Supported by Claude/Copilot)</footer>
+</div>
+
+<dialog id="formulaDialog" class="formula-dialog">
+  <div class="formula-dialog-header">
+    <h2 id="formulaTitle"></h2>
+    <button type="button" class="formula-close" onclick="document.getElementById('formulaDialog').close()">Close</button>
+  </div>
+  <img id="formulaImage" src="" alt="">
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
